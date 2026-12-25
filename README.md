@@ -14,7 +14,7 @@ Built and used daily on a Galaxy A56 (One UI). Free.
 
 ## Download
 
-**[NovaProfiles-v0.9.2.apk](https://github.com/ola1de/novaprofiles/releases/download/v0.9.2/NovaProfiles-v0.9.2.apk)**
+**[NovaProfiles-v0.9.2.apk](https://github.com/ola1de/novaprofiles/raw/main/release/NovaProfiles-v0.9.2.apk)**
 (17 MB, Android)
 
 SHA-256: `860b7ec40503236a68684641805cb7c82dddfde96ffef9e7b1238a8f6348acd0`
